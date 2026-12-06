@@ -1,0 +1,3 @@
+model,architecture,imgsz,evaluation_set,images,overall_map50_pct,fo_ap50_pct,fo_precision_pct,fo_recall_pct,fo_ap50_95_pct
+M3,YOLO11m,960,original_industrial_test,147,78.92,66.34,96.57,66.67,30.00
+M3,YOLO11m,960,synthetic_challenge,6,,85.23,95.65,83.33,46.92

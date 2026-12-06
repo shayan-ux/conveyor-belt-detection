@@ -1,0 +1,7 @@
+path: /absolute/path/to/real
+train: train/images
+val: valid/images
+test: test/images
+names:
+  0: big_coal
+  1: foreign_object

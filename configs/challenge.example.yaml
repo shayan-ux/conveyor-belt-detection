@@ -1,0 +1,8 @@
+# Evaluation only. All split keys refer to the same six challenge images.
+path: /absolute/path/to/challenge
+train: images
+val: images
+test: images
+names:
+  0: big_coal
+  1: foreign_object

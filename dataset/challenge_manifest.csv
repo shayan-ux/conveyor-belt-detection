@@ -1,0 +1,7 @@
+planned_id,original_challenge_id,provenance,generator_record,foreign_object,annotation_review,nearest_split,perceptual_hash_distance
+Shayan_0001,AI_01,synthetic,unverified,Metal strip,owner approved,train,2
+Shayan_0002,AI_02,synthetic,Gemini filename evidence,Perforated metal plate,owner approved,train,6
+Shayan_0003,AI_03,synthetic,Gemini filename evidence,L-shaped metal bracket,owner approved,train,2
+Shayan_0004,AI_04,synthetic,unverified,Adjustable wrench,owner approved,train,4
+Shayan_0005,AI_05,synthetic,unverified,Partially occluded metal plate,owner approved,train,4
+Shayan_0006,AI_06,synthetic,unverified,Rusty metal rod,owner approved,train,6
